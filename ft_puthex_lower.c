@@ -1,0 +1,11 @@
+#include "ft_printf.h"
+
+void ft_puthex_lower(unsigned int num)
+{
+    ft_puthex_pf(num,"0123456789abcdef");
+}
+
+// int main()
+// {
+//     ft_puthex_lower(255);
+// }
