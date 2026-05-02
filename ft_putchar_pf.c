@@ -1,13 +1,24 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_putchar_pf.c                                    :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: marcebar <marcebar@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/05/02 09:19:13 by marcebar          #+#    #+#             */
+/*   Updated: 2026/05/02 17:08:35 by marcebar         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "ft_printf.h"
 
-void    ft_putchar_pf(char c)
+int	ft_putchar_pf(char c)
 {
-    write(1, &c, 1);
+	return (write(1, &c, 1));
 }
 
 // int main()
 // {
 //     ft_putchar_pf('O');
-
 //     return 0;
 // }
